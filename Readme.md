@@ -1,7 +1,7 @@
-# 🔐 Data Audit & Provenance System (PostgreSQL)
+# 🔐 Data Audit & Provenance Monitoring Dashboard
 
 ## 📌 Project Overview
-The **Data Audit & Provenance System** is a PostgreSQL-based database project designed to **track, monitor, and preserve the history of data changes** in a secure and structured way.  
+The **Data Audit & Provenance Monitoring Dashboard** is a PostgreSQL-based database project designed to **track, monitor, and preserve the history of data changes** in a secure and structured way.  
 It records **who performed an action, what action was performed, on which record, and when**, ensuring transparency and accountability.
 
 This type of system is widely used in **fintech, healthcare, SaaS, and compliance-driven applications** where auditability and data integrity are critical.
